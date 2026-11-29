@@ -27,6 +27,30 @@ This repository holds **connection files only** (no server code, no keys) for So
 
 Sonnaru does not sell anything inside ChatGPT. Quotes, contracts and payment happen on sonnaru.com (Korea) or by email and PayPal invoice (outside Korea).
 
+## Other editors and AI apps
+The server needs no sign-in, keys or headers.
+
+- **VS Code (GitHub Copilot):** add to `.mcp.json` in the workspace root, or to `~/.copilot/mcp-config.json` for all workspaces:
+  ```json
+  {"mcpServers": {"sonnaru": {"type": "http", "url": "https://sonnaru.com/mcp/public", "tools": ["*"]}}}
+  ```
+  Older setups that still use `.vscode/mcp.json` take the same entry under `"servers"` instead of `"mcpServers"`, without the `tools` field: `{"servers": {"sonnaru": {"type": "http", "url": "https://sonnaru.com/mcp/public"}}}`.
+- **Gemini CLI (without the extension):** `gemini mcp add --transport http sonnaru https://sonnaru.com/mcp/public`, or in `~/.gemini/settings.json`:
+  ```json
+  {"mcpServers": {"sonnaru": {"httpUrl": "https://sonnaru.com/mcp/public"}}}
+  ```
+- **Windsurf / Devin Desktop:** add to `~/.config/devin/mcp_config.json` (or `.devin/mcp_config.json` in a project):
+  ```json
+  {"mcpServers": {"sonnaru": {"url": "https://sonnaru.com/mcp/public", "transport": "http"}}}
+  ```
+- **Cline:** MCP Servers → *Remote Servers* → name `sonnaru`, URL `https://sonnaru.com/mcp/public`, transport *Streamable HTTP* → *Add Server*. Or in `cline_mcp_settings.json`:
+  ```json
+  {"mcpServers": {"sonnaru": {"type": "streamableHttp", "url": "https://sonnaru.com/mcp/public", "disabled": false, "autoApprove": []}}}
+  ```
+  Leave `type` set: without it Cline falls back to the legacy SSE transport.
+- **Mistral Le Chat:** add `https://sonnaru.com/mcp/public` as a custom MCP connector.
+- **Perplexity:** Plugins → *Add custom* → *Add MCP connector* → *Remote* → name `Sonnaru`, URL `https://sonnaru.com/mcp/public`; under *Advanced*, authentication *None* and transport *Streamable HTTP* → tick the acknowledgement → *Add*. In an organization, members can add their own connectors only if an admin allows it.
+
 ## When it is useful
 - Korean text written or translated by AI should be checked by a native speaker before it is published.
 - A decision needs human judgment or accountability rather than an AI answer.
