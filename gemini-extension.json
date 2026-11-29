@@ -1,0 +1,9 @@
+{
+  "name": "sonnaru",
+  "version": "0.1.0",
+  "description": "Sonnaru: people in Korea for the parts of AI work that need a human (native Korean review of AI-generated text, human judgment). Read-only public tools; no payments.",
+  "mcpServers": {
+    "sonnaru": { "httpUrl": "https://sonnaru.com/mcp/public" }
+  },
+  "contextFileName": "GEMINI.md"
+}
