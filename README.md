@@ -16,6 +16,17 @@ This repository holds **connection files only** (no server code, no keys) for So
 - **Cursor:** this repo is also a Cursor plugin (`.cursor-plugin/plugin.json`, `mcp.json`, `skills/`), or add a remote MCP server with URL `https://sonnaru.com/mcp/public`.
 - **Other clients:** add a remote MCP server with URL `https://sonnaru.com/mcp/public`.
 
+## ChatGPT, Codex and the OpenAI API
+- **ChatGPT (web):** Plugins → + → *Add custom MCP server* → URL `https://sonnaru.com/mcp/public` (no authentication). Per OpenAI help (checked 2026-11-29): full custom MCP support is for ChatGPT Business and Enterprise/Edu (in Business, only workspace admins and owners can create and publish it); Pro users can connect custom MCP servers with read/fetch permissions; web only.
+- **Codex (CLI, desktop, IDE):** `codex mcp add sonnaru --url https://sonnaru.com/mcp/public`
+- **OpenAI Responses API:**
+  ```json
+  {"type": "mcp", "server_label": "sonnaru", "server_url": "https://sonnaru.com/mcp/public", "require_approval": "always"}
+  ```
+  Keeping `require_approval` on is recommended: a person should confirm before any human work is requested.
+
+Sonnaru does not sell anything inside ChatGPT. Quotes, contracts and payment happen on sonnaru.com (Korea) or by email and PayPal invoice (outside Korea).
+
 ## When it is useful
 - Korean text written or translated by AI should be checked by a native speaker before it is published.
 - A decision needs human judgment or accountability rather than an AI answer.
