@@ -13,7 +13,8 @@ This repository holds **connection files only** (no server code, no keys) for So
 ## Install
 - **Claude Code / Claude plugin:** this repo is a Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`, `skills/`). Or add the server directly: `claude mcp add --transport http sonnaru https://sonnaru.com/mcp/public`
 - **Gemini CLI:** `gemini extensions install https://github.com/angelon000/sonnaru-mcp` (uses `gemini-extension.json`)
-- **Cursor / other clients:** add a remote MCP server with URL `https://sonnaru.com/mcp/public`.
+- **Cursor:** this repo is also a Cursor plugin (`.cursor-plugin/plugin.json`, `mcp.json`, `skills/`), or add a remote MCP server with URL `https://sonnaru.com/mcp/public`.
+- **Other clients:** add a remote MCP server with URL `https://sonnaru.com/mcp/public`.
 
 ## When it is useful
 - Korean text written or translated by AI should be checked by a native speaker before it is published.
