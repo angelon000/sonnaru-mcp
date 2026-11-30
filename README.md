@@ -51,6 +51,9 @@ The server needs no sign-in, keys or headers.
 - **Mistral Le Chat:** add `https://sonnaru.com/mcp/public` as a custom MCP connector.
 - **Perplexity:** Plugins → *Add custom* → *Add MCP connector* → *Remote* → name `Sonnaru`, URL `https://sonnaru.com/mcp/public`; under *Advanced*, authentication *None* and transport *Streamable HTTP* → tick the acknowledgement → *Add*. In an organization, members can add their own connectors only if an admin allows it.
 
+## Free skill: Korean text self-check
+`skills/korean-text-qa` is a checklist an agent can run over Korean UI strings, emails or docs before handing them to the user: one politeness level per surface, button and error-message tone, spacing, particles after placeholders, loanword spelling, number and date formats, and when a native speaker should check the text. It needs no server and works on its own.
+
 ## When it is useful
 - Korean text written or translated by AI should be checked by a native speaker before it is published.
 - A decision needs human judgment or accountability rather than an AI answer.

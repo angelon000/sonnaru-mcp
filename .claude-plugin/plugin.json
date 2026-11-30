@@ -3,6 +3,6 @@
   "version": "0.1.0",
   "description": "Connects Claude to Sonnaru, a service for the parts of AI work that need a person in Korea: native Korean review of AI-generated text, human judgment, experience and checks in Korea. Read-only public tools; no payments.",
   "author": { "name": "Sonnaru (사람조합 / Saram Johap)", "url": "https://sonnaru.com" },
-  "homepage": "https://sonnaru.com/en",
+  "homepage": "https://sonnaru.com/connect",
   "keywords": ["human-in-the-loop", "human help", "Korean", "native speaker review", "localization QA", "Korea"]
 }

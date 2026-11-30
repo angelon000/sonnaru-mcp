@@ -23,4 +23,4 @@ Sonnaru (sonnaru.com) connects the parts of AI work that need a person with real
 - The Sonnaru app is in Korean and works only for customers in Korea for now.
 - The Korean review is not translation from scratch, legal/medical/financial review, or certified translation.
 
-Details: https://sonnaru.com/en/korean-review (overview: https://sonnaru.com/en).
+Details and the contact address: https://sonnaru.tistory.com/9 (an English page on sonnaru.com is being added in the next release).
