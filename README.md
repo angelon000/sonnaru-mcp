@@ -8,6 +8,7 @@ This repository holds **connection files only** (no server code, no keys) for So
 
 ## Public MCP server
 [![Sonnaru Human Help MCP connector](https://glama.ai/mcp/connectors/com.sonnaru/human-help/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonnaru/human-help)
+[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dangelon000%252Fsonnaru-mcp%26metric%3Drelease)](https://hol.org/registry/plugins/angelon000%2Fsonnaru-mcp)
 
 - URL: `https://sonnaru.com/mcp/public` (Streamable HTTP, no sign-in)
 - Listed in the official MCP Registry as `com.sonnaru/human-help`
