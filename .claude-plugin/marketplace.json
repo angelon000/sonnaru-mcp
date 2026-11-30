@@ -12,7 +12,7 @@
       "name": "sonnaru-human-help",
       "source": "./",
       "description": "Korean text self-check skill and a read-only connection to Sonnaru, a service for the parts of AI work that need a person in Korea (native Korean review, human judgment, checks in Korea). No payments.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "homepage": "https://sonnaru.com/connect",
       "repository": "https://github.com/angelon000/sonnaru-mcp",
       "license": "MIT",

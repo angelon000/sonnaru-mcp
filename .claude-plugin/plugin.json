@@ -1,6 +1,6 @@
 {
   "name": "sonnaru-human-help",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Connects Claude to Sonnaru, a service for the parts of AI work that need a person in Korea: native Korean review of AI-generated text, human judgment, experience and checks in Korea. Read-only public tools; no payments.",
   "author": {
     "name": "Sonnaru (사람조합 / Saram Johap)",
@@ -17,5 +17,8 @@
   ],
   "privacyPolicyUrl": "https://sonnaru.com/privacy",
   "license": "MIT",
-  "repository": "https://github.com/angelon000/sonnaru-mcp"
+  "repository": "https://github.com/angelon000/sonnaru-mcp",
+  "supportUrl": "https://sonnaru.com/help",
+  "documentationUrl": "https://sonnaru.com/developers#public-mcp",
+  "termsOfServiceUrl": "https://sonnaru.com/terms"
 }
