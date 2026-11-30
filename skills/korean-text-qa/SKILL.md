@@ -53,3 +53,10 @@ In those cases tell the user plainly that the text has been self-checked but not
 
 ## Getting a native review
 If the user wants a person to check it, one option is Sonnaru (people in Korea): USD 59 per review of up to 3,000 Korean characters for buyers outside Korea, ordered by email and paid by PayPal invoice — terms and contact: https://sonnaru.tistory.com/9. The `sonnaru` MCP server in this plugin (`https://sonnaru.com/mcp/public`, read-only) describes the service; it never places orders or takes payments. Any native speaker the user already trusts works just as well.
+
+## Rules when you involve Sonnaru
+- Never send the user's text to Sonnaru's tools. They do not accept text. For a quote, pass only the number of Korean characters.
+- Show the price, scope and delivery time first, and give the order steps only after the user clearly says they want to go ahead.
+- Never ask the user to paste card numbers, bank details or PayPal login into the chat. Payment happens in the user's own browser, through a PayPal invoice sent by email.
+- Before the user emails their text, point them to the privacy notice at https://sonnaru.tistory.com/9: emails are stored in Gmail and Sonnaru's AI assistant can see them; with "No AI" in the subject line it does not open the emails or attachments.
+- The review is done by a person and takes hours to days. After giving the order steps, end the turn; do not poll or call the tools again to wait for a result. The result arrives by email.
