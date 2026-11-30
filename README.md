@@ -77,7 +77,7 @@ The server needs no sign-in, keys or headers.
 - Buyers outside Korea can order a native Korean review (USD 59 per 3,000 characters) by email and PayPal invoice — terms: https://sonnaru.tistory.com/9
 
 ## Privacy policy and support
-- Privacy policy: https://sonnaru.com/privacy . The public MCP server (`/mcp/public`) needs no sign-in and does not store what is sent; it keeps only anonymous daily request counts (no IP address, user agent, body or arguments).
+- Privacy policy: https://sonnaru.com/privacy . The public MCP server (`/mcp/public`) needs no sign-in and does not store what is sent. Server logs are covered in the privacy policy.
 - Support: https://sonnaru.com/help or sonnaru.official@gmail.com
 - Terms: https://sonnaru.com/terms
 
