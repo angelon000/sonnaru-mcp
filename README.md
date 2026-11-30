@@ -11,6 +11,7 @@ This repository holds **connection files only** (no server code, no keys) for So
 - The tools are read-only: they never create orders, take payments or store what you send.
 
 ## Install
+- **Claude Code plugin marketplace:** `/plugin marketplace add angelon000/sonnaru-mcp`, then `/plugin install sonnaru-human-help@sonnaru`.
 - **Claude Code / Claude plugin:** this repo is a Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`, `skills/`). Or add the server directly: `claude mcp add --transport http sonnaru https://sonnaru.com/mcp/public`
 - **Gemini CLI:** `gemini extensions install https://github.com/angelon000/sonnaru-mcp` (uses `gemini-extension.json`)
 - **Cursor:** this repo is also a Cursor plugin (`.cursor-plugin/plugin.json`, `mcp.json`, `skills/`), or add a remote MCP server with URL `https://sonnaru.com/mcp/public`.

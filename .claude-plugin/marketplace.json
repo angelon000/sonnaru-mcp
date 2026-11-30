@@ -1,0 +1,19 @@
+{
+  "name": "sonnaru",
+  "owner": { "name": "Sonnaru (사람조합 / Saram Johap)", "url": "https://sonnaru.com" },
+  "metadata": {
+    "description": "Sonnaru plugins: native Korean review and other human help from people in Korea, plus a free Korean text self-check skill."
+  },
+  "plugins": [
+    {
+      "name": "sonnaru-human-help",
+      "source": "./",
+      "description": "Korean text self-check skill and a read-only connection to Sonnaru, a service for the parts of AI work that need a person in Korea (native Korean review, human judgment, checks in Korea). No payments.",
+      "version": "0.2.0",
+      "homepage": "https://sonnaru.com/connect",
+      "repository": "https://github.com/angelon000/sonnaru-mcp",
+      "license": "MIT",
+      "keywords": ["korean", "localization", "proofreading", "human-in-the-loop", "native speaker review"]
+    }
+  ]
+}
