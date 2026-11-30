@@ -1,5 +1,7 @@
 # Sonnaru MCP — people in Korea for the human parts of AI work
 
+<img src="assets/logo-512.png" alt="Sonnaru logo" width="96" height="96">
+
 [Sonnaru](https://sonnaru.com) connects the parts of AI work that need a person with real people in Korea: native Korean review of AI-generated or translated Korean text, human judgment, experience, creative work and checks in Korea.
 
 This repository holds **connection files only** (no server code, no keys) for Sonnaru's public, read-only MCP server.
@@ -13,6 +15,14 @@ This repository holds **connection files only** (no server code, no keys) for So
 - The tools are read-only: they never create orders, take payments or store what you send.
 
 ## Install
+### One-click install
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sonnaru&config=%7B%22url%22%3A%22https%3A%2F%2Fsonnaru.com%2Fmcp%2Fpublic%22%7D)
+[Install in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522sonnaru%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsonnaru.com%252Fmcp%252Fpublic%2522%257D)
+
+LM Studio (open this link in a browser): `lmstudio://add_mcp?name=sonnaru&config=eyJ1cmwiOiJodHRwczovL3Nvbm5hcnUuY29tL21jcC9wdWJsaWMifQ%3D%3D` (config is `{"url":"https://sonnaru.com/mcp/public"}`)
+
+### Other ways
+- **Agent skills (skills.sh and other agents):** `npx skills add angelon000/sonnaru-mcp` installs `korean-text-qa` (Korean text self-check list, no server needed) and `sonnaru-human-help` (when and how to ask a person in Korea through the Sonnaru MCP server).
 - **Claude Code plugin marketplace:** `/plugin marketplace add angelon000/sonnaru-mcp`, then `/plugin install sonnaru-human-help@sonnaru`.
 - **Claude Code / Claude plugin:** this repo is a Claude plugin (`.claude-plugin/plugin.json`, `.mcp.json`, `skills/`). Or add the server directly: `claude mcp add --transport http sonnaru https://sonnaru.com/mcp/public`
 - **Gemini CLI:** `gemini extensions install https://github.com/angelon000/sonnaru-mcp` (uses `gemini-extension.json`)
