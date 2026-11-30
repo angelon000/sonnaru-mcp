@@ -5,6 +5,8 @@
 This repository holds **connection files only** (no server code, no keys) for Sonnaru's public, read-only MCP server.
 
 ## Public MCP server
+[![Sonnaru Human Help MCP connector](https://glama.ai/mcp/connectors/com.sonnaru/human-help/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonnaru/human-help)
+
 - URL: `https://sonnaru.com/mcp/public` (Streamable HTTP, no sign-in)
 - Listed in the official MCP Registry as `com.sonnaru/human-help`
 - Tools: `list_services`, `how_to_request_human_help`, `list_open_jobs`. A fourth tool, `quote_korean_review` (USD quote for a native Korean review), is being added in the next release.
