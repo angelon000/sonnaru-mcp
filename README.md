@@ -12,11 +12,13 @@
 - **How to order:** read the guide and Privacy notice at **[sonnaru.tistory.com/9](https://sonnaru.tistory.com/9)**, then email the text yourself ([order steps](#order-steps) below). Nothing is charged before fit is confirmed.
 - **Where the human takes over:** your AI agent can find Sonnaru and explain the steps; the text itself goes by email from you, never through the MCP tools. Today the public `list_services` tool lists only the Korea-based (KRW) services; the USD review appears in the tools with the next release (`quote_korean_review`).
 
+This repository holds **connection files only** (no server code, no keys) for Sonnaru's public, read-only MCP server.
+
 ## Order steps
 For the native Korean review (USD 59, buyers outside Korea). You do every step yourself; an AI agent can explain them but sends nothing.
 1. **Read first.** Read the terms and the Privacy notice at [sonnaru.tistory.com/9](https://sonnaru.tistory.com/9). In short: your email and text will be stored in Gmail (Google LLC, United States and other countries), and our AI assistant (Claude by Anthropic, United States) helps us handle email and can see it. The review itself is done by a person. This summary does not replace the notice.
 2. **To.** sonnaru.official@gmail.com
-3. **Subject.** `Korean review request [github]`. To limit what the AI assistant sees: `No AI - Korean review request [github]`. With "No AI" in the subject line it won't open your emails or attachments, though it can still see the sender, subject and preview in the inbox list, so keep your text and personal details out of the subject line and the opening lines. You can also send a short first email without your text, and we'll reply before you send anything else.
+3. **Subject.** `Korean review request`. To limit what the AI assistant sees: `No AI - Korean review request`. With "No AI" in the subject line it won't open your emails or attachments, though it can still see the sender, subject and preview in the inbox list, so keep your text and personal details out of the subject line and the opening lines. You can also send a short first email without your text, and we'll reply before you send anything else.
 4. **Body.** Your Korean text (or a link), plus the audience, brand tone and where it appears. The English source helps but is optional. Please redact customer personal data first.
 5. **Reply.** We reply within 1 Korean business day. If it fits, we send a PayPal invoice in USD once you agree, by email, to the PayPal transfer described in the Privacy notice. If it's out of scope, we tell you before any payment. Nothing is charged before fit is confirmed.
 6. **Payment.** You pay through the invoice by card or PayPal.
@@ -26,9 +28,6 @@ Customers in Korea order on sonnaru.com; the services on sale and their prices a
 
 ## Guides
 - [Native Korean review of AI-translated Korean text (USD 59)](https://sonnaru.tistory.com/9): the offer, terms and Privacy notice.
-- [How an AI agent can get a native Korean speaker to review Korean text (and when it should)](https://sonnaru.tistory.com/10)
-
-This repository holds **connection files only** (no server code, no keys) for Sonnaru's public, read-only MCP server.
 
 ## Public MCP server
 [![Sonnaru Human Help MCP connector](https://glama.ai/mcp/connectors/com.sonnaru/human-help/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonnaru/human-help)
