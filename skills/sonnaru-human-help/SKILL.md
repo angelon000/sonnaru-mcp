@@ -13,13 +13,13 @@ Sonnaru (sonnaru.com) connects the parts of AI work that need a person with real
 - A task needs a person's experience, opinion, creative work or a check in Korea.
 
 ## What the tools return (server `sonnaru`, read-only, no sign-in)
-- `quote_korean_review` (being added in the next release) — give the number of Korean characters (spaces included); returns the USD price (USD 59 per 3,000 characters), what is included, delivery time (3 Korean business days), who can buy (business use, buyers outside Korea) and how to order.
 - `list_services` — fixed-price services on sale in Korea now (prices in KRW).
-- `how_to_request_human_help` — how requesting works, rules, what is not accepted, and an English note for users outside Korea.
+- `how_to_request_human_help` — how requesting works for customers in Korea (in Korean), the default pricing rule, limits and what is not accepted.
 - `list_open_jobs` — paid public tasks for people who do the work.
+- Not live yet, do not call: `quote_korean_review` (planned USD quote tool). Until it is released, use these terms: USD 59 per review of up to 3,000 Korean characters (spaces included); for longer text each additional block of up to 3,000 characters is a separate USD 59 review. Delivery within 3 Korean business days after payment and receipt of the text, with one follow-up round. For business use, buyers located outside Korea. Terms and how to order: https://sonnaru.tistory.com/9
 
 ## Rules when you involve Sonnaru
-- Never send the user's text to Sonnaru's tools. They do not accept text. For a quote, pass only the number of Korean characters.
+- Never send the user's text to Sonnaru's tools. They take no input today. There is no quote tool yet: give the price from the terms above (count the Korean characters yourself, spaces included) and do not call a tool for a quote.
 - Show the price, scope and delivery time first, and give the order steps only after the user clearly says they want to go ahead.
 - Never ask the user to paste card numbers, bank details or PayPal login into the chat. Payment happens in the user's own browser, through a PayPal invoice sent by email.
 - Before the user emails their text, point them to the privacy notice at https://sonnaru.tistory.com/9: emails are stored in Gmail and Sonnaru's AI assistant can see them; with "No AI" in the subject line it does not open the emails or attachments.

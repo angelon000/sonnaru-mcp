@@ -6,8 +6,8 @@
 
 ## Need a native Korean speaker to check AI-translated Korean?
 - **What:** a person (native Korean speaker in Korea, not AI) reviews your existing AI- or machine-translated Korean text: app strings, landing pages, marketing copy, emails.
-- **Price and delivery:** USD 59 per review of up to 3,000 Korean characters (spaces included). Corrected Korean text plus a change table with reasons in English, within 3 Korean business days after payment and receipt of the text, with one follow-up round.
-- **Who can buy:** businesses, developers and creators located outside Korea (PayPal invoice).
+- **Price and delivery:** USD 59 per review of up to 3,000 Korean characters (spaces included). Corrected Korean text plus a change table with reasons in English, within 3 Korean business days after payment and receipt of the text, with one follow-up round (requested within 14 days of delivery).
+- **Who can buy:** businesses, developers and creators located outside Korea, for business use only (PayPal invoice).
 - **Not included:** translation from scratch, certified translation, legal compliance review, testing builds.
 - **How to order:** read the guide and Privacy notice at **[sonnaru.tistory.com/9](https://sonnaru.tistory.com/9)**, then email the text yourself. Nothing is charged before fit is confirmed.
 - **Where the human takes over:** your AI agent can find Sonnaru and explain the steps; the text itself goes by email from you, never through the MCP tools. Today the public `list_services` tool lists only the Korea-based (KRW) services; the USD review appears in the tools with the next release (`quote_korean_review`).
@@ -16,7 +16,7 @@ This repository holds **connection files only** (no server code, no keys) for So
 
 ## Public MCP server
 [![Sonnaru Human Help MCP connector](https://glama.ai/mcp/connectors/com.sonnaru/human-help/badges/score.svg)](https://glama.ai/mcp/connectors/com.sonnaru/human-help)
-[![HOL Guard](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dangelon000%252Fsonnaru-mcp%26metric%3Drelease)](https://hol.org/registry/plugins/angelon000%2Fsonnaru-mcp)
+[![HOL owner verified](https://img.shields.io/endpoint?url=https%3A%2F%2Fhol.org%2Fapi%2Fregistry%2Fbadges%2Fplugin%3Fslug%3Dangelon000%252Fsonnaru-mcp%26metric%3Dverified&label=HOL%20owner%20verified)](https://hol.org/registry/plugins/angelon000%2Fsonnaru-mcp)
 
 - URL: `https://sonnaru.com/mcp/public` (Streamable HTTP, no sign-in)
 - Listed in the official MCP Registry as `com.sonnaru/human-help`
