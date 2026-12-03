@@ -4,6 +4,8 @@
 
 [Sonnaru](https://sonnaru.com) connects the parts of AI work that need a person with real people in Korea: native Korean review of AI-generated or translated Korean text, human judgment, experience, creative work and checks in Korea.
 
+**Add it in one step:** add `https://sonnaru.com/mcp/public` as a custom connector or remote MCP server (no sign-in, read-only). In Claude Code: `claude mcp add --transport http sonnaru https://sonnaru.com/mcp/public`. Other clients are under [Install](#install).
+
 ## Need a native Korean speaker to check AI-translated Korean?
 - **What:** a person (native Korean speaker in Korea, not AI) reviews your existing AI- or machine-translated Korean text: app strings, landing pages, marketing copy, emails.
 - **Price and delivery:** USD 59 per review of up to 3,000 Korean characters (spaces included). Corrected Korean text plus a change table with reasons in English, within 3 Korean business days after payment and receipt of the text, with one follow-up round (requested within 14 days of delivery).
