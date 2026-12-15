@@ -11,8 +11,8 @@
 - **Price and delivery:** USD 59 per review of up to 3,000 Korean characters (spaces included). Corrected Korean text plus a change table with reasons in English, within 3 Korean business days after payment and receipt of the text, with one follow-up round (requested within 14 days of delivery).
 - **Who can buy:** businesses, developers and creators located outside Korea, for business use only (PayPal invoice).
 - **Not included:** translation from scratch, certified translation, legal compliance review, testing builds.
-- **How to order:** read the guide and Privacy notice at **[sonnaru.tistory.com/9](https://sonnaru.tistory.com/9)**, then email the text yourself ([order steps](#order-steps) below). Nothing is charged before fit is confirmed.
-- **Where the human takes over:** your AI agent can find Sonnaru and explain the steps; the text itself goes by email from you, never through the MCP tools. Today the public `list_services` tool lists only the Korea-based (KRW) services; the USD review appears in the tools with the next release (`quote_korean_review`).
+- **How to order:** read the guide and Privacy notice at **[sonnaru.com/en/korean-review](https://sonnaru.com/en/korean-review)** (also [sonnaru.tistory.com/9](https://sonnaru.tistory.com/9)), then email the text yourself ([order steps](#order-steps) below). Nothing is charged before fit is confirmed.
+- **Where the human takes over:** your AI agent can find Sonnaru and explain the steps; the text itself goes by email from you, never through the MCP tools. The public `quote_korean_review` tool gives the USD price from a character count; `list_services` lists the Korea-based (KRW) services.
 
 This repository holds **connection files only** (no server code, no keys) for Sonnaru's public, read-only MCP server.
 
@@ -37,7 +37,7 @@ Customers in Korea order on sonnaru.com; the services on sale and their prices a
 
 - URL: `https://sonnaru.com/mcp/public` (Streamable HTTP, no sign-in)
 - Listed in the official MCP Registry as `com.sonnaru/human-help`
-- Tools: `list_services`, `how_to_request_human_help`, `list_open_jobs`. A fourth tool, `quote_korean_review` (USD quote for a native Korean review), is being added in the next release.
+- Tools: `list_services`, `how_to_request_human_help`, `list_open_jobs`, `quote_korean_review` (USD quote from a character count), `korean_text_checklist` (self-check list by kind of text). The last two take only a number or a kind of text, never your text.
 - The tools are read-only: they never create orders, take payments or store what you send.
 
 ## Install

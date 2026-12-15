@@ -16,10 +16,11 @@ Sonnaru (sonnaru.com) connects the parts of AI work that need a person with real
 - `list_services` — fixed-price services on sale in Korea now (prices in KRW).
 - `how_to_request_human_help` — how requesting works for customers in Korea (in Korean), the default pricing rule, limits and what is not accepted.
 - `list_open_jobs` — paid public tasks for people who do the work.
-- Not live yet, do not call: `quote_korean_review` (planned USD quote tool). Until it is released, use these terms: USD 59 per review of up to 3,000 Korean characters (spaces included); for longer text each additional block of up to 3,000 characters is a separate USD 59 review. Delivery within 3 Korean business days after payment and receipt of the text, with one follow-up round. For business use, buyers located outside Korea. Terms and how to order: https://sonnaru.tistory.com/9
+- `quote_korean_review` — USD quote for a native Korean review. Takes only `korean_characters` (a count, spaces included), never the text. Terms it returns: USD 59 per review of up to 3,000 Korean characters (spaces included); for longer text each additional block of up to 3,000 characters is a separate USD 59 review. Delivery within 3 Korean business days after payment and receipt of the text, with one follow-up round. For business use, buyers located outside Korea. Terms and how to order: https://sonnaru.tistory.com/9
+- `korean_text_checklist` — a free self-check list for Korean text. Takes only `content_type` (app_ui, marketing, email_message, docs or other), never the text.
 
 ## Rules when you involve Sonnaru
-- Never send the user's text to Sonnaru's tools. They take no input today. There is no quote tool yet: give the price from the terms above (count the Korean characters yourself, spaces included) and do not call a tool for a quote.
+- Never send the user's text to Sonnaru's tools. They take only a character count (`quote_korean_review`) or a kind of text (`korean_text_checklist`). Count the Korean characters yourself, spaces included, and pass only the number.
 - Show the price, scope and delivery time first, and give the order steps only after the user clearly says they want to go ahead.
 - Never ask the user to paste card numbers, bank details or PayPal login into the chat. Payment happens in the user's own browser, through a PayPal invoice sent by email.
 - Before the user emails their text, point them to the privacy notice at https://sonnaru.tistory.com/9: emails are stored in Gmail and Sonnaru's AI assistant can see them; with "No AI" in the subject line it does not open the emails or attachments.
@@ -43,4 +44,4 @@ For customers in Korea, do not state a price from memory: call `list_services` a
 - The Sonnaru app is in Korean and works only for customers in Korea for now.
 - The Korean review is not translation from scratch, legal/medical/financial review, or certified translation.
 
-Details and the contact address: https://sonnaru.tistory.com/9 (an English page on sonnaru.com is being added in the next release).
+Details and the contact address: https://sonnaru.com/en/korean-review (also https://sonnaru.tistory.com/9).
